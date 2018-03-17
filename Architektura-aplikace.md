@@ -9,14 +9,14 @@ Skript pro obsluhu formuláře a pro komunikaci s CalculatorController.
 
 # Backend
 ## CalculatorController
-Přijme vstupní parametry z formuláře v calculator.html a použije LoanCalculator pro získání vypočítaných údajů o úvěru.
+Přijme vstupní parametry z formuláře v calculator.html a použije LoanCalculator pro získání vypočítaných údajů o úvěru LoanInfoData.
 Vstupní parametry jsou reprezentovány pomocí instance třídy LoanInputData.
 
 ## LoanCalculator
 Rozhraní pro vypočítání údajů o úvěru na základě vstupních parametrů LoanInputData.
 
 ## LoanCalculatorImpl
-Implementace LoanCalculator využívající LoanPropertiesRuleRepository pro získání vhodného objektu LoanPropertiesRule na základě vstupních parametrů.
+Implementace LoanCalculator využívající LoanPropertiesRuleRepository pro získání vhodného objektu LoanPropertiesRule na základě vstupních parametrů. Z LoanPropertiesRule pak vypočítá informace o úvěru LoanInfoData.
 
 ## Models
 ### LoanPropertiesRule
