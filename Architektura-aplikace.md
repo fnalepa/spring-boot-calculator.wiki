@@ -1,0 +1,23 @@
+# Frontend
+## calculator.html
+Statická stránka obsahující formulář pro vyplnění vstupních parametrů úvěru a zobrazující údaje na základně vstupních dat.
+Na stránce jsou použity knihovny Bootstrap a jQuery.
+Po změně vstupních parametrů úvěru je proveden AJAX požadavek na CalculatorController pro získání vypočítaných údajů o úvěru.
+
+## calculator_scripts.js
+Skript pro obsluhu formuláře a pro komunikaci s CalculatorController.
+
+# Backend
+## CalculatorController
+Přijme vstupní parametry z formuláře v calculator.html a použije LoanCalculator pro získání vypočítaných údajů o úvěru.
+Vstupní parametry jsou reprezentovány pomocí instance třídy LoanInputData.
+
+## LoanCalculator
+Rozhraní pro vypočítání údajů o úvěru na základě vstupních parametrů LoanInputData.
+
+## LoanCalculatorImpl
+Implementace LoanCalculator využívající LoanPropertiesRuleRepository pro získání odpovídajícího objektu LoanPropertiesRule na základě vstupních parametrů.
+
+## LoanPropertiesRule
+Entita obsahující údaje nutné pro výpočet údajů o úvěru. Instance entity jsou uloženy v in-memory databázi.
+
