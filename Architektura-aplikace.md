@@ -16,8 +16,14 @@ Vstupní parametry jsou reprezentovány pomocí instance třídy LoanInputData.
 Rozhraní pro vypočítání údajů o úvěru na základě vstupních parametrů LoanInputData.
 
 ## LoanCalculatorImpl
-Implementace LoanCalculator využívající LoanPropertiesRuleRepository pro získání odpovídajícího objektu LoanPropertiesRule na základě vstupních parametrů.
+Implementace LoanCalculator využívající LoanPropertiesRuleRepository pro získání vhodného objektu LoanPropertiesRule na základě vstupních parametrů.
 
-## LoanPropertiesRule
+## Models
+### LoanPropertiesRule
 Entita obsahující údaje nutné pro výpočet údajů o úvěru. Instance entity jsou uloženy v in-memory databázi.
 
+### LoanInputData
+Vstupní data pro výpočet úvěru. Obsahuje částku k půjčení, délku splácení a informaci, jestli je požadováno pojištění.
+
+### LoanInfoData
+Vypočítaná data úvěru. Obsahuje měsíční splátku, výši úroku, RPSN, měsíční pojištění a celkovou částku, která se během úvěru zaplatí.
