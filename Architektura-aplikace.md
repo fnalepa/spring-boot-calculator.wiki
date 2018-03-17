@@ -20,7 +20,7 @@ Implementace LoanCalculator využívající LoanPropertiesRuleRepository pro zí
 
 ## Models
 ### LoanPropertiesRule
-Entita obsahující údaje nutné pro výpočet údajů o úvěru. Instance entity jsou uloženy v in-memory databázi.
+Entita obsahující údaje nutné pro výpočet údajů o úvěru. Instance entity jsou uloženy v in-memory databázi. Soubor data.sql obsahuje příkaz pro počáteční naplnění databáze.
 
 ### LoanInputData
 Vstupní data pro výpočet úvěru. Obsahuje částku k půjčení, délku splácení a informaci, jestli je požadováno pojištění.
